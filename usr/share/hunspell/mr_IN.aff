@@ -203,7 +203,7 @@ REP त्या त्या_
 REP ज्या ज्या_
 REP ऊन वून
 REP वून ऊन
-REP लु लू 
+REP लु लू
 REP वू ऊ
 REP उ ऊ
 REP ऊ उ
@@ -223,8 +223,9 @@ REP -ह ऱ्ह
 REP ऍ अ‍ॅ
 REP अा आ
 
-SFX N Y 1
+SFX N Y 2
 SFX N णे 0 णे
+SFX N 0 त णे
 
 SFX Q Y 89
 SFX Q णे वतो णे
@@ -317,8 +318,9 @@ SFX Q णे वलेल्यां/Abcd णे
 SFX Q णे वल्या/Aacd णे
 SFX Q णे वणे/NO णे
 
-SFX R Y 76
+SFX R Y 77
 SFX R णे ाविणे/P णे
+SFX R णे ाविणेत णे
 SFX R णे ावतो णे
 SFX R णे ावते णे
 SFX R णे ावतोस णे
@@ -678,9 +680,9 @@ SFX h 0 ं/AFbcd .
 SFX i Y 1
 SFX i 0 े/AFacd .
 
-
-SFX M Y 44
+SFX M Y 45
 SFX M णे विणे णे
+SFX M णे विणेत णे
 SFX M णे वितो णे
 SFX M णे विते णे
 SFX M णे वितोस णे
