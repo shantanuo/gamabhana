@@ -643,7 +643,7 @@ SFX	v	া	িতেছেন/wX	[^য়]া	"জানিতেছেন"	তি�
 SFX	v	য়া	ইতেছেন/xX	[^ও]য়া	"চুইতেছেন"	তিনি	        সাধু 	present continuous
 SFX	v	ওয়া	তেছেন/βX	ওয়া		"খাইতেছেন"	তিনি	        সাধু	present continuous
 SFX	v	নো	ইতেছেন/OX	নো		"ঘুমাইতেছেন" তিনি	        সাধু	present continuous	$
-SFX	v	া	ব/wX		^য়া]া		"জানব"	আমি	চলিত		future & future imperative
+SFX	v	া	ব/wX  [^য়া]া		"জানব"	আমি	চলিত		future & future imperative
 SFX	v	য়া	ব		[^ও]য়া	"চোব"		আমি	চলিত		future & future imperative
 SFX	v	ওয়া	ব/γX		ওয়া		"খাব"		আমি	চলিত		future & future imperative
 SFX	v	নো	ব/ZX		নো		"ঘুমাব"	আমি	চলিত		future & future imperative
