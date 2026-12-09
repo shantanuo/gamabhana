@@ -647,43 +647,43 @@ SFX	v	া	ব/wX  [^য়া]া		"জানব"	আমি	চলিত		future & 
 SFX	v	য়া	ব		[^ও]য়া	"চোব"		আমি	চলিত		future & future imperative
 SFX	v	ওয়া	ব/γX		ওয়া		"খাব"		আমি	চলিত		future & future imperative
 SFX	v	নো	ব/ZX		নো		"ঘুমাব"	আমি	চলিত		future & future imperative
-SFX	v	া	বো/wX	^য়া]া		"জানবো"	আমি	চলিত		future & future imperative alt
+SFX	v	া	বো/wX	[^য়া]া		"জানবো"	আমি	চলিত		future & future imperative alt
 SFX	v	য়া	বো		[^ও]য়া	"চোবো"	আমি	চলিত		future & future imperative alt
 SFX	v	ওয়া	বো/γX	ওয়া		"খাবো"	আমি	চলিত		future & future imperative alt
 SFX	v	নো	বো/ZX	নো		"ঘুমাবো"	আমি	চলিত		future & future imperative
-SFX	v	া	বি/wX		^য়া]া		"জানবি"	তুই	চলিত		future & future imperative
+SFX	v	া	বি/wX		[^য়া]া		"জানবি"	তুই	চলিত		future & future imperative
 SFX	v	য়া	বি/xX		[^ও]য়া	"চুবি"		তুই	চলিত		future & future imperative
 SFX	v	ওয়া	বি/IX		ওয়া		"খাবি"		তুই	চলিত		future & future imperative
 SFX	v	নো	বি/ZX		নো		"ঘুমাবি"	তুই	চলিত		future & future imperative
 SFX	v	ওয়া	বা/IX		ওয়া		"খাবা"		তুই	চলিত		future & future imperative alt
 SFX	v	নো	বা/ZX		নো		"ঘুমাবা"	তুই	চলিত		future & future imperative alt
-SFX	v	া	বে/wX		^য়া]া		"জানবে"	তুমি/সে চলিত		future & future imperative
+SFX	v	া	বে/wX		[^য়া]া		"জানবে"	তুমি/সে চলিত		future & future imperative
 SFX	v	য়া	বে		[^ও]য়া	"চোবে"	তুমি/সে চলিত		future & future imperative
 SFX	v	ওয়া	বে/γX	ওয়া		"খাবে"		তুমি/সে চলিত		future & future imperative
 SFX	v	নো	বে/ZX	নো		"ঘুমাবে"	তুমি	চলিত		future & future imperative
-SFX	v	া	বা/wX		^য়া]া		"জানবা"	তুমি	চলিত		future & future imperative alt আঞ্চলিক
+SFX	v	া	বা/wX		[^য়া]া		"জানবা"	তুমি	চলিত		future & future imperative alt আঞ্চলিক
 SFX	v	য়া	বা		[^ও]য়া	"চোবা"	তুমি	চলিত		future & future imperative alt আঞ্চলিক
 SFX	v	া	বেন/wX	া 		"জানবেন"	তিনি	চলিত		future & future imperative
 SFX	v	য়া	বেন		[^ও]য়া	"চোবেন"	তিনি	চলিত		future & future imperative
 SFX	v	ওয়া	বেন/γX	ওয়া 		"খাবেন"	তিনি	চলিত		future & future imperative
 SFX	v	নো	বেন/ZX	নো		"ঘুমাবেন"	তিনি	চলিত		future & future imperative
-SFX	v	া	িব/wX	^য়া]া		"জানিব"	আমি	        সাধু	future & future imperative
+SFX	v	া	িব/wX	[^য়া]া		"জানিব"	আমি	        সাধু	future & future imperative
 SFX	v	য়া	ইব/xX	[^ও]য়া	"চুইব"		আমি	        সাধু	future & future imperative
 SFX	v	ওয়া	ব/βX		ওয়া		"খাইব"	আমি	        সাধু	future & future imperative
 SFX	v	নো	ইব/OX	নো		"ঘুমাইব"	আমি	        সাধু	future & future imperative
-SFX	v	া	িবি/wX	^য়া]া		"জানিবি"	তুই	        সাধু	future & future imperative
+SFX	v	া	িবি/wX	[^য়া]া		"জানিবি"	তুই	        সাধু	future & future imperative
 SFX	v	য়া	ইবি/xX	[^ও]য়া	"চুইবি"	তুই	        সাধু	future & future imperative
 SFX	v	ওয়া	বি/βX		ওয়া		"খাইবি"	তুই 	        সাধু	future & future imperative
 SFX	v	নো	ইবি/OX	নো		"ঘুমাইবি"	তুই	        সাধু	future & future imperative
-SFX	v	া	িবা/wX	^য়া]া		"জানিবা"	তুই 	        সাধু	future & future imperative alt ???
+SFX	v	া	িবা/wX	[^য়া]া		"জানিবা"	তুই 	        সাধু	future & future imperative alt ???
 SFX	v	য়া	ইবা/xX	[^ও]য়া	"চুইবা"	তুই	        সাধু	future & future imperative alt ???
 SFX	v	ওয়া	বা/βX		ওয়া		"খাইবা"	তুই 	        সাধু	future & future imperative alt ???
 SFX	v	নো	ইবা/OX	নো		"ঘুমাইবা"	তুই	        সাধু	future & future imperative alt ???
-SFX	v	া	িবে/wX	^য়া]া		"জানিবে"	তুমি/সে        সাধু	future & future imperative
+SFX	v	া	িবে/wX	[^য়া]া		"জানিবে"	তুমি/সে        সাধু	future & future imperative
 SFX	v	য়া	ইবে/xX	[^ও]য়া	"চুইবে"	তুমি/সে        সাধু	future & future imperative
 SFX	v	ওয়া	বে/βX	ওয়া		"খাইবে"	তুমি/সে        সাধু	future & future imperative
 SFX	v	নো	ইবে/OX	নো		"ঘুমাইবে"	তুমি/সে        সাধু	future & future imperative
-SFX	v	া	িবেন/wX	^য়া]া		"জানিবেন"	তিনি	        সাধু	future & future imperative
+SFX	v	া	িবেন/wX	[^য়া]া		"জানিবেন"	তিনি	        সাধু	future & future imperative
 SFX	v	য়া	ইবেন/xX	[^ও]য়া	"চুইবেন"	তিনি	        সাধু	future & future imperative
 SFX	v	ওয়া	বেন/βX	ওয়া		"খাইবেন"	তিনি	        সাধু	future & future imperative
 SFX	v	নো	ইবেন/OX	নো		"ঘুমাইবেন"	তিনি	        সাধু	future & future imperative
